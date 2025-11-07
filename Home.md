@@ -1,12 +1,16 @@
 Welcome to the talent-flow!
-* Landing Page 👍 
+* Landing Page 
 ![0 0](https://github.com/user-attachments/assets/afdfc3f1-c2a1-42ca-a69e-2bf177f832e8)
 ![0 1](https://github.com/user-attachments/assets/b265a290-7945-4e05-b748-f55274a44482)
 ![0 2](https://github.com/user-attachments/assets/865a845c-9800-4c37-a6ce-e68be4e7fd4f)
 ![0 3](https://github.com/user-attachments/assets/8d3802a8-2c1c-4741-b7a4-0ca8f447656a)
+* Signup/ Register an Org Page
 ![0](https://github.com/user-attachments/assets/a9c9f41e-ea5c-4bae-9620-e13fca9b5fc3)
+> Dashboard Page
 ![1](https://github.com/user-attachments/assets/04b1a882-08dc-48bb-acf1-ca908562e9f8)
+> Profile Page
 ![2](https://github.com/user-attachments/assets/e8701194-485d-4233-8340-11f000d4ab32)
+
 ![3](https://github.com/user-attachments/assets/49689ee4-51ef-415a-b85d-3725ba181e14)
 ![4](https://github.com/user-attachments/assets/b4074cf5-0c99-4506-a5e9-18f8f165315d)
 ![5](https://github.com/user-attachments/assets/019fb172-692f-4055-b48b-7b2c0c497a31)
