@@ -1,4 +1,5 @@
 Welcome to the talent-flow!
+* Landing Page 👍 
 ![0 0](https://github.com/user-attachments/assets/afdfc3f1-c2a1-42ca-a69e-2bf177f832e8)
 ![0 1](https://github.com/user-attachments/assets/b265a290-7945-4e05-b748-f55274a44482)
 ![0 2](https://github.com/user-attachments/assets/865a845c-9800-4c37-a6ce-e68be4e7fd4f)
