@@ -25,9 +25,9 @@ Welcome to the talent-flow!
 * Recruitment Page
 ![11](https://github.com/user-attachments/assets/cdb922b8-fbce-49d7-91d8-0c4407ac00cd)
 * Payroll Page
-![12](https://github.com/user-attachments/assets/1adfeeae-56b1-42ec-aa78-d58f2832dad5)
+![Payroll](https://github.com/user-attachments/assets/beea66e0-47e3-4e66-ba08-0de3b5927970)
 * Reports Page
-![Reports](https://github.com/user-attachments/assets/beea66e0-47e3-4e66-ba08-0de3b5927970)
+![Reports](https://github.com/user-attachments/assets/1adfeeae-56b1-42ec-aa78-d58f2832dad5)
 * Docs Page
 ![Docs](https://github.com/user-attachments/assets/d606c1d0-1683-4ff6-a229-f76da157b635)
 * Admin Login
