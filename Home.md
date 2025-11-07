@@ -18,14 +18,15 @@ Welcome to the talent-flow!
 ![6](https://github.com/user-attachments/assets/331dc65c-29c6-4302-9e9b-c920c7c40440)
 ![7](https://github.com/user-attachments/assets/e2085d0d-c623-4e81-9d92-63d648608ca3)
 ![8](https://github.com/user-attachments/assets/9b2be3fe-81fc-47a3-9905-0c4ed1ed1e18)
-* Leave Page
-![9](https://github.com/user-attachments/assets/6c60d958-facb-4701-a996-2df98c0e7d9b)
 * Performance Page
+![9](https://github.com/user-attachments/assets/6c60d958-facb-4701-a996-2df98c0e7d9b)
+* Leave Page
 ![10](https://github.com/user-attachments/assets/5a5aed94-e8bc-4b65-98ae-05785e201e97)
-* Recruitment Page
-![11](https://github.com/user-attachments/assets/cdb922b8-fbce-49d7-91d8-0c4407ac00cd)
 * Payroll
+![11](https://github.com/user-attachments/assets/cdb922b8-fbce-49d7-91d8-0c4407ac00cd)
+* Recruitment Page
 ![12](https://github.com/user-attachments/assets/1adfeeae-56b1-42ec-aa78-d58f2832dad5)
+* 
 ![Reports](https://github.com/user-attachments/assets/beea66e0-47e3-4e66-ba08-0de3b5927970)
 ![Docs](https://github.com/user-attachments/assets/d606c1d0-1683-4ff6-a229-f76da157b635)
 ![Admin Login](https://github.com/user-attachments/assets/22df323c-f4fd-4c07-a2b0-4e82bd4a81f5)
